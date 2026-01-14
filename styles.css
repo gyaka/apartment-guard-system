@@ -1,0 +1,574 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #333;
+    margin: 20px 0;
+}
+
+/* Form Styles */
+form {
+    width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form input[type="text"], form input[type="password"], form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+form input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Error/Success Messages */
+p {
+    text-align: center;
+    font-size: 16px;
+}
+
+p[style*="color: red;"] {
+    color: red;
+}
+
+p[style*="color: green;"] {
+    color: green;
+}
+
+/* Table Styles */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f4f7fc;
+    font-weight: bold;
+}
+
+td {
+    background-color: #fafafa;
+}
+
+td a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav a {
+    font-size: 16px;
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Button Styles */
+.back-button {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+/* General Body Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+h1 {
+    text-align: center;
+    color: #4CAF50;
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+/* Section Heading Styles */
+h2 {
+    color: #333;
+    font-size: 1.8em;
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Form Styles */
+form {
+    width: 70%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+form input:focus {
+    border-color: #4CAF50;
+    outline: none;
+    background-color: #fff;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Error & Success Message Styles */
+p {
+    font-size: 1.1em;
+    text-align: center;
+}
+
+p[style*="color: red"] {
+    color: #f44336;
+}
+
+p[style*="color: green"] {
+    color: #4CAF50;
+}
+
+/* QR Code Section */
+h3 {
+    text-align: center;
+    color: #333;
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+img {
+    display: block;
+    max-width: 300px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Resident Details Section */
+.resident-details {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 70%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.resident-details p {
+    font-size: 1.2em;
+    margin: 10px 0;
+    color: #555;
+}
+
+/* Navigation Styles */
+nav {
+    text-align: center;
+    margin-top: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-size: 1.1em;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+    }
+
+    .resident-details {
+        width: 90%;
+    }
+
+    h2, h3 {
+        font-size: 1.6em;
+    }
+}
+/* General Body Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+h1 {
+    text-align: center;
+    color: #4CAF50;
+    margin-top: 30px;
+    font-size: 2.5em;
+}
+
+/* Section Heading Styles */
+h2 {
+    color: #333;
+    font-size: 1.8em;
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Form Styles */
+form {
+    width: 70%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+form input:focus {
+    border-color: #4CAF50;
+    outline: none;
+    background-color: #fff;
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Error & Success Message Styles */
+p {
+    font-size: 1.1em;
+    text-align: center;
+}
+
+p[style*="color: red"] {
+    color: #f44336;
+}
+
+p[style*="color: green"] {
+    color: #4CAF50;
+}
+
+/* QR Code Section */
+h3 {
+    text-align: center;
+    color: #333;
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+img {
+    display: block;
+    max-width: 300px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Styles */
+nav {
+    text-align: center;
+    margin-top: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4CAF50;
+    font-size: 1.1em;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+/* Admin Actions Section */
+h2 + ul {
+    margin-top: 30px;
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+h2 + ul li {
+    margin: 10px 0;
+}
+
+h2 + ul a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2em;
+    background-color: #f4f7fc;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h2 + ul a:hover {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+/* Back Button Styling */
+.back-button {
+    font-weight: bold;
+    color: #fff;
+    background-color: #4CAF50;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-align: center;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.back-button:hover {
+    background-color: #45a049;
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+    }
+
+    h2, h3 {
+        font-size: 1.6em;
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+form label {
+    font-size: 16px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4caf50;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+#scan-result {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #4caf50;
+}
+
+.info-box {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.info-box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.info-box p strong {
+    font-weight: bold;
+}
+
+a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: #45a049;
+}

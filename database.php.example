@@ -1,0 +1,18 @@
+<?php
+// database.php - EXAMPLE Configuration
+// IMPORTANT: Copy this file and remove .example extension
+// Update with your actual database credentials
+
+$servername = "localhost";  // Your database host
+$username = "root";         // Your database username
+$password = "";             // Your database password (CHANGE THIS!)
+$dbname = "apartment_security";  // Your database name
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname, 3306);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+?>

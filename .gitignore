@@ -1,0 +1,27 @@
+# Database configuration (contains passwords)
+database.php
+
+# QR Code images (generated files)
+qr_codes/*.png
+qr_codes/*.jpg
+
+# Cache files
+phpqrcode/cache/*
+!phpqrcode/cache/.gitkeep
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
